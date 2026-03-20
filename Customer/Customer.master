@@ -1,0 +1,76 @@
+﻿<%@ Master Language="VB" CodeFile="Customer.master.vb" Inherits="Customer_Customer" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style type="text/css">
+        .auto-style1 {
+            width: 100%;
+            border: 1px solid #000000;
+        }
+        .auto-style2 {
+            width: 209px;
+            height: 96px;
+        }
+        .auto-style3 {
+            text-align: center;
+        }
+        .auto-style4 {
+            color: #000000;
+            font-size: large;
+            background-color: #33CCFF;
+        }
+        .auto-style5 {
+            text-align: center;
+            height: 147px;
+        }
+        .auto-style6 {
+            height: 22px;
+            background-color: #0099FF;
+            text-align: center;
+        }
+        .auto-style7 {
+            background-color: #33CCFF;
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <table align="center" cellspacing="1" class="auto-style1">
+            <tr>
+                <td class="auto-style5">
+                    <br />
+                    <img alt="" class="auto-style2" src="../Images/LogoF.png" /><br />
+                    <strong>
+                    <asp:Menu ID="Menu1" runat="server" CssClass="auto-style4" ForeColor="Black" Height="30px" Orientation="Horizontal" RenderingMode="Table" Width="100%">
+                        <Items>
+                            <asp:MenuItem Text="Home" Value="New Item"></asp:MenuItem>
+                            <asp:MenuItem Text="About Us" Value="New Item"></asp:MenuItem>
+                            <asp:MenuItem Text="Donation" Value="New Item"></asp:MenuItem>
+                            <asp:MenuItem Text="Enquiry" Value="New Item"></asp:MenuItem>
+                            <asp:MenuItem Text="Customer Registration" Value="New Item"></asp:MenuItem>
+                            <asp:MenuItem Text="Restro Registration" Value="New Item"></asp:MenuItem>
+                        </Items>
+                    </asp:Menu>
+                    </strong></td>
+            </tr>
+            <tr>
+                <td class="auto-style3">
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                    </asp:ContentPlaceHolder>
+                </td>
+            </tr>
+            <tr>
+                <td class="auto-style6"><strong><marquee scroll amount="20" class="auto-style7">Projected By Pran & Pranav</marquee></strong></td>
+            </tr>
+            <tr>
+                <td>&nbsp;</td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
