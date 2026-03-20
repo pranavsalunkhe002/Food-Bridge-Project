@@ -1,0 +1,82 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Admin.master.cs" Inherits="Admin_Admin" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style type="text/css">
+        .auto-style1 {
+            width: 100%;
+        }
+        .auto-style3 {
+            height: 24px;
+            width: 1270px;
+            text-align: center;
+        }
+        .auto-style4 {
+            width: 1270px;
+        }
+        .auto-style7 {
+            width: 1270px;
+            height: 19px;
+        }
+        .auto-style11 {
+            width: 1270px;
+            text-align: center;
+        }
+        .auto-style13 {
+            font-size: large;
+            background-color: #0033CC;
+        }
+        .auto-style14 {
+            background-color: #33CCFF;
+        }
+        .auto-style16 {
+            width: 229px;
+            height: 85px;
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+    <table align="center" cellpadding="0" cellspacing="0" class="auto-style1">
+        <tr>
+            <td class="auto-style3">
+                <br />
+                <img alt="" src="../Images/LogoF.png" class="auto-style16" /><br />
+                <br />
+                </td>
+        </tr>
+        <tr>
+            <td class="auto-style11">
+                <strong>
+                <asp:Menu ID="Menu1" runat="server" BackColor="#00CCFF" BorderColor="Black" BorderStyle="Dashed" ForeColor="Black" Height="30px" Orientation="Horizontal" RenderingMode="Table" Width="100%" CssClass="auto-style13" >
+                    <Items>
+                        <asp:MenuItem Text="Home" Value="Home"></asp:MenuItem>
+                        <asp:MenuItem Text="About Us" Value="About Us">
+                        </asp:MenuItem>
+                        <asp:MenuItem Text="Donation" Value="Donation"></asp:MenuItem>
+                        <asp:MenuItem Text="Enquiry" Value="Enquiry"></asp:MenuItem>
+                        <asp:MenuItem Text="Customer Registration" Value="Customer Registration"></asp:MenuItem>
+                        <asp:MenuItem Text="Restro Registration" Value="Restro Registration"></asp:MenuItem>
+                    </Items>
+                </asp:Menu>
+                </strong>
+            </td>
+        </tr>
+        <tr>
+            <td class="auto-style4">
+                <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                </asp:ContentPlaceHolder>
+            </td>
+        </tr>
+        <tr>
+            <td class="auto-style7"><strong><marquee scrooll amount="20" class="auto-style14">Projected By PRANAV & PRANAV</marquee></strong></td>
+        </tr>
+    </table>
+    </form>
+</body>
+</html>
